@@ -8,7 +8,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, f1_score
 
-from src.task_c import (
+from src/task_c import (
     data_loading,
     preprocessing,
     model_training
