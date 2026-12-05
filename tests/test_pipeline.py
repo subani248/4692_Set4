@@ -1,7 +1,12 @@
 
 # SET 4 - TASK D: CI/CD TESTING
-import sys
 import os
+import sys
+
+sys.path.insert(
+    0,
+    os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+)
 
 sys.path.insert(
     0,
@@ -13,7 +18,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, f1_score
 
-from src/task_c import (
+from src.task_c import (
     data_loading,
     preprocessing,
     model_training
