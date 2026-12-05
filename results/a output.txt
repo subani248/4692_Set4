@@ -1,0 +1,141 @@
+
+========== DATASET INFORMATION ==========
+Dataset Shape: (550, 7)
+
+Data Types:
+ temperature_c    float64
+humidity_pct     float64
+pm25             float64
+pm10             float64
+no2              float64
+wind_speed       float64
+air_quality          str
+dtype: object
+
+Summary Statistics:
+        temperature_c  humidity_pct        pm25        pm10         no2  wind_speed
+count     550.000000    550.000000  550.000000  550.000000  550.000000  550.000000
+mean       25.852727     55.778182   40.133455   67.962545   22.862545   10.355636
+std         5.609105     21.311483   25.756851   44.730227   16.040692    5.612593
+min        11.800000     20.200000    2.000000    2.700000    0.700000    0.500000
+25%        22.300000     37.025000   21.500000   35.825000   11.225000    5.625000
+50%        25.800000     55.000000   35.100000   60.350000   20.300000   10.650000
+75%        29.500000     74.050000   52.625000   87.175000   31.300000   15.200000
+max        42.500000     94.600000  142.000000  265.300000  148.600000   20.000000
+
+Missing Values:
+ temperature_c    0
+humidity_pct     0
+pm25             0
+pm10             0
+no2              0
+wind_speed       0
+air_quality      0
+dtype: int64
+
+Duplicate Records: 0
+
+========== TARGET DISTRIBUTION ==========
+air_quality
+moderate    237
+good        213
+poor        100
+Name: count, dtype: int64
+
+Training Records: 440
+Testing Records: 110
+
+========== Logistic_Regression ==========
+Accuracy: 0.8
+Macro Precision: 0.8164893617021276
+Macro Recall: 0.7832261256803562
+Macro F1-Score: 0.7960598896769109
+
+Classification Report:
+               precision    recall  f1-score   support
+
+        good       0.81      0.88      0.84        43
+    moderate       0.77      0.77      0.77        47
+        poor       0.88      0.70      0.78        20
+
+    accuracy                           0.80       110
+   macro avg       0.82      0.78      0.80       110
+weighted avg       0.80      0.80      0.80       110
+
+
+========== Random_Forest ==========
+Accuracy: 0.7727272727272727
+Macro Precision: 0.7833061002178651
+Macro Recall: 0.7612897905327397
+Macro F1-Score: 0.7696913349087261
+
+Classification Report:
+               precision    recall  f1-score   support
+
+        good       0.77      0.86      0.81        43
+    moderate       0.76      0.72      0.74        47
+        poor       0.82      0.70      0.76        20
+
+    accuracy                           0.77       110
+   macro avg       0.78      0.76      0.77       110
+weighted avg       0.77      0.77      0.77       110
+
+
+========== FINAL MODEL ==========
+Best Model: Logistic_Regression
+Best Macro F1-Score: 0.7960598896769109
+
+Task (a) completed successfully!
+
+
+
+
+
+
+
+
+
+task b 
+
+2026/12/05 12:04:03 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+
+Model: Logistic_Regression
+Accuracy: 0.8
+Macro Precision: 0.8164893617021276
+Macro Recall: 0.7832261256803562
+Macro F1: 0.7960598896769109
+2026/12/05 12:04:12 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+
+Model: Random_Forest
+Accuracy: 0.7727272727272727
+Macro Precision: 0.7833061002178651
+Macro Recall: 0.7612897905327397
+Macro F1: 0.7696913349087261
+
+========== MODEL COMPARISON ==========
+Best Model: Logistic_Regression
+Best Macro F1: 0.7960598896769109
+
+MLflow experiment tracking completed!
+
+
+task c
+
+
+AIR QUALITY MLOPS PIPELINE STARTED
+
+STEP 1: DATA LOADING
+Dataset loaded: (550, 7)
+
+STEP 2: DATA PREPROCESSING
+Preprocessing completed
+
+STEP 3: MODEL TRAINING
+Model training completed
+
+STEP 4: MODEL EVALUATION
+Accuracy: 0.7727272727272727
+Macro F1-Score: 0.7696913349087261
+Evaluation completed
+
+ALL PIPELINE COMPONENTS EXECUTED SUCCESSFULLY
