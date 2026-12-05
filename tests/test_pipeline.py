@@ -1,7 +1,12 @@
 
 # SET 4 - TASK D: CI/CD TESTING
-
+import sys
 import os
+
+sys.path.insert(
+    0,
+    os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+)
 import joblib
 import pandas as pd
 

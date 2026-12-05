@@ -17,10 +17,18 @@ from sklearn.metrics import accuracy_score, f1_score
 def data_loading():
     print("\nSTEP 1: DATA LOADING")
 
-    df = pd.read_csv("dataset/set4_air_quality.csv")
-    df = df.drop_duplicates()
+    BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-    print("Dataset loaded:", df.shape)
+    DATA_PATH = os.path.join(
+        BASE_DIR,
+        "dataset",
+        "set4_air_quality.csv"
+    )
+
+    df = pd.read_csv(DATA_PATH)
+
+    print("Dataset Shape:", df.shape)
+
     return df
 
 # Component 2: Data Preprocessing
